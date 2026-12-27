@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>PhotoSift — Support</title>
+  <meta name="description" content="Answers to common questions about PhotoSift, and how to report a bug or suggest an idea.">
+  <meta name="theme-color" content="#123445">
+  <link rel="canonical" href="https://halans.github.io/PhotoSift/support.html">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="PhotoSift">
+  <meta property="og:url" content="https://halans.github.io/PhotoSift/support.html">
+  <meta property="og:title" content="PhotoSift — Support">
+  <meta property="og:description" content="Answers to common questions about PhotoSift, and how to report a bug or suggest an idea.">
+  <meta property="og:image" content="https://halans.github.io/PhotoSift/assets/og-image.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="assets/favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" sizes="192x192" href="assets/favicon-192.png">
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+  <link rel="stylesheet" href="assets/site.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header>
+    <nav class="wrap nav" aria-label="Main">
+      <a class="brand" href="index.html"><img src="assets/favicon.png" alt="" width="30" height="30">PhotoSift</a>
+      <ul>
+        <li class="optional"><a href="index.html#features">Features</a></li>
+        <li><a href="support.html" aria-current="page">Support</a></li>
+        <li><a href="privacy.html">Privacy</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main" class="wrap prose">
+    <div class="page-head">
+      <p class="eyebrow">Support</p>
+      <h1>How can we help?</h1>
+      <p class="lead">Answers to common questions, and how to get in touch. PhotoSift also has full help built in: choose <strong>Help ▸ PhotoSift Help</strong> (⌘?).</p>
+    </div>
+
+    <h2>Questions</h2>
+    <details>
+      <summary>Does PhotoSift delete my photos?</summary>
+      <p>Never on its own. Nothing changes until you review a cleanup plan and confirm it. Files then move to the Finder Trash, where you can put them back, and PhotoSift never empties the Trash. At least one copy of every photo is always kept.</p>
+    </details>
+    <details>
+      <summary>How does it know two photos are duplicates?</summary>
+      <p>Exact duplicates are compared byte for byte: two files are only grouped when their contents are identical. Similar photos (bursts, resizes, near-identical shots) are shown separately, for you to compare. They're never marked automatically.</p>
+    </details>
+    <details>
+      <summary>Can I use it with my Photos library?</summary>
+      <p>Yes. Choose <strong>File ▸ Add Albums from Photos…</strong> (⇧⌘O) to scan the whole library or chosen albums. Photos stays read-only: PhotoSift never deletes, edits or moves anything there. Flag photos with X, then choose <strong>Review ▸ Add Flagged to Review Album in Photos</strong> to collect them in a “PhotoSift: Review” album, where you delete them yourself.</p>
+    </details>
+    <details>
+      <summary>Why are some Photos items skipped?</summary>
+      <p>When an original is only in iCloud, PhotoSift doesn't download it. Similar and blur use the preview Photos keeps on your Mac; exact duplicates need the original, so those items are listed under Skipped.</p>
+    </details>
+    <details>
+      <summary>What do the keys do?</summary>
+      <p><kbd>X</kbd> flags for the Trash, <kbd>K</kbd> keeps, <kbd>0</kbd>–<kbd>5</kbd> rate, and <kbd>⌫</kbd> clears your rating. <kbd>Space</kbd> opens Quick Look. Ratings and flags stay in PhotoSift and are never written into your files.</p>
+    </details>
+    <details>
+      <summary>What is the Keeper Score?</summary>
+      <p>A technical 1–5★ suggestion based on how sharp the photo's subject is at normal viewing size. Brightness isn't part of it. Photos the Blur view flags score 1★; photos too dark or flat to judge are <em>Not scored</em>. Your own rating always replaces it.</p>
+    </details>
+    <details>
+      <summary>Will it keep my RAW and JPEG together?</summary>
+      <p>Yes. A RAW or DNG and the JPEG with the same name in the same folder are treated as a pair: with <strong>Review ▸ Match RAW and JPEG Pairs</strong> on, rating or keeping one applies to both, and a pair is never split by a cleanup.</p>
+    </details>
+    <details>
+      <summary>Why didn't Auto Mark mark the copies in my other folder?</summary>
+      <p>Auto Mark doesn't mark across sources unless you ask it to. Designate your trusted folder as a keeper collection (Control-click it in the sidebar), then turn on <strong>Allow Marks Across Sources</strong> in Exact Duplicates.</p>
+    </details>
+    <details>
+      <summary>Does emptying the Trash free the space shown?</summary>
+      <p>Space is freed once you empty the Trash. Files that are APFS clones of each other may free less than their size suggests.</p>
+    </details>
+    <details>
+      <summary>How do I go back to an earlier scan?</summary>
+      <p><strong>File ▸ Open Recent</strong> lists the sets of folders and albums you scanned before, with their ratings and flags. Unchanged files reuse saved results, so reopening is quick.</p>
+    </details>
+    <details>
+      <summary>What do I need?</summary>
+      <p>A Mac with macOS 27.3 or later. PhotoSift is free, with no in-app purchases.</p>
+    </details>
+
+    <h2 id="contact">Get in touch</h2>
+    <p>Found a bug, have a question or an idea? <a href="https://github.com/halans/PhotoSift/issues">Open an issue on GitHub</a>. For a bug, say which macOS version you're on and what you did just before, and include a screenshot if you can. Please don't attach photos you wouldn't want to share publicly: issues are public.</p>
+    <p style="margin-bottom:72px"></p>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <p>© 2026 JJ Halans. Mac and macOS are trademarks of Apple Inc.</p>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="support.html">Support</a></li>
+        <li><a href="privacy.html">Privacy</a></li>
+      </ul>
+    </div>
+  </footer>
+</body>
+</html>
